@@ -1,3 +1,5 @@
+[Originally written 2018/11/14]
+
 ### Making it sexier with crypto
 
 By using the same general model, but using a bit of crypto magic (modifying how the swap is verified), it is possible to enable:
