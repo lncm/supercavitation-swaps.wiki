@@ -1,5 +1,7 @@
 [Originally written 2018/11/13]
 
+*Note, this document was written before hackathon and actual implementation differs*
+
 This document will briefly go over our research journey so far and proposed implementation.
 
 Two users, Alice and Bob, wish to make a trade. Alice has LNBTC (Lightning Network BTC), and Bob has RBTC (Rootstock Bitcoin).
