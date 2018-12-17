@@ -92,7 +92,7 @@ To implement this lifecycle, several components will be deployed by LNCM, includ
 
 - RBTC Node (we set up a public node https://rsk.lncm.io, but it could be any, including local)
 - Smart Contract System + Registry Deployment
-- React Web UI Frontend for Alice, deployed to https://lncm.github.io/rsk-hackathon-ui, allows her (or anyone) to:
+- React Web UI Frontend for Alice, deployed to https://lncm.github.io/supercavitation-ui, allows her (or anyone) to:
 	- Read data from RBTC node
 	- Browse the registry (`0xR`)
 	- Talk to Bob's Web Service (over HTTPS REST)
@@ -125,7 +125,6 @@ Ideally, the backend server can be easily deployed.
 
 ### Optimisations & Improvements
 
-
 - More functionality for the registry, such as unregistering, administration, ranking, reputation, etc.
 - We could allow bob to override the advertised swap parameters on a per-swap basis, to facilitate 'mates rates', etc.
 - To save a bit of gas, we can allow bob to skip the hash step when redeeming the swap.
@@ -134,15 +133,3 @@ Ideally, the backend server can be easily deployed.
 - Deploy to other chains
 - Explore other communication channels between Alice and Bob (WebRTC, p2p protocols?)
 - Can improve the deposit step by allowing Alice to retrieve her funds if bob disappears? What's the best schema for to returning the deposit to Alice (in RBTC), if she can prove Bob is trying to cheat her (some kind of time-lock step)?
-
-### Code / APIs
-
-A lot of the contract code can be composed from https://github.com/OpenZeppelin/openzeppelin-solidity/tree/master/contracts
-
-#### Communications Protocol
-
-Bi-directional communication that is compatible with browsers is easily achieved using [WebSockets](https://en.wikipedia.org/wiki/WebSocket). [WebRTC](https://en.wikipedia.org/wiki/WebRTC) has the advantage of inbuilt NAT traversal using STUN but is said to be harder to work with.
-
-TBD, let's define the more technical details on-site?
-
-We can go into specifics about
