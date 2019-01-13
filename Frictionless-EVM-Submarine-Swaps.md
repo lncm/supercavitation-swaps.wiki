@@ -20,7 +20,7 @@ Limitations: does not work with EVM chains.
 
 Research uncovered an EVM-compatible submarine swap implementation created by Jason Wong, which does on-chain verification; it validates a `paymentHash` (the hash of `preImage`) to prove that a payment invoice has been paid.
 
-https://medium.com/@jason.hcwong/atomic-on-chain-ltc-to-off-chain-btc-swap-811565f86166
+https://blog.goodaudience.com/atomic-on-chain-eth-to-off-chain-btc-swap-3c959ab22e52
 
 https://rinkeby.etherscan.io/address/0x3427f002e69500189b4c6c11dca68b9447f98ad3#code
 
