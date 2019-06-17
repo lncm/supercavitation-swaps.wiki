@@ -1,8 +1,5 @@
 [Originally written 2018/11/13]
 
-Video Demo:
-https://www.youtube.com/watch?v=yqiRMy6mmms
-
 *Note, this document was written before hackathon and actual implementation differs*
 
 This document will briefly go over our research journey so far and proposed implementation.
